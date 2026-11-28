@@ -16,7 +16,7 @@ A machine-learning-based diabetes risk screening prototype using the Pima Indian
 - Blood Pressure
 
 ## Live Application
-[Click here to open Diabetes Risk Screening Assistant](https://status.gradio.app/)
+[Click here to open Diabetes Risk Screening Assistant](https://7861-m-s-usw4b0-25igsj6c8w2jf-b.us-west4.prod.r.colab.dev/)
 
 ## Dataset
 https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database
